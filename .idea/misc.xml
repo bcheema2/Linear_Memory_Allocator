@@ -4,4 +4,5 @@
     <option name="pythonIntegrationState" value="YES" />
   </component>
   <component name="CMakeWorkspace" PROJECT_DIR="$PROJECT_DIR$" />
+  <component name="ProjectRootManager" version="2" project-jdk-name="~/C++ Projects/CPP Projects/Memory Allocator/.venv" project-jdk-type="Python SDK" />
 </project>

@@ -3,6 +3,8 @@
   <component name="ProjectModuleManager">
     <modules>
       <module fileurl="file://$PROJECT_DIR$/.idea/Memory Allocator.iml" filepath="$PROJECT_DIR$/.idea/Memory Allocator.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/Memory_Allocator.iml" filepath="$PROJECT_DIR$/.idea/Memory_Allocator.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/memory-allocator.iml" filepath="$PROJECT_DIR$/.idea/memory-allocator.iml" />
     </modules>
   </component>
 </project>
